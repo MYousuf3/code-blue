@@ -1,0 +1,663 @@
+{
+  "metadata": {
+    "sourceName": "Georgia State OEMS - Summarized Field Reference",
+    "packageVersion": "2026.04.02",
+    "packageUpdatedAt": "2026-04-02"
+  },
+  "protocols": [
+    {
+      "id": "cardiac_arrest",
+      "title": "Cardiac Arrest",
+      "aliases": ["arrest", "vf", "vt", "pea", "asystole", "code"],
+      "category": "Cardiology",
+      "priorityRank": 1,
+      "overview": "Immediate high-quality CPR, rhythm-based defibrillation strategy, airway and oxygenation support, and rapid transport coordination when indicated.",
+      "signsSymptoms": ["Unresponsive", "No normal breathing", "No palpable pulse"],
+      "assessment": ["Confirm arrest", "Determine rhythm as shockable or non-shockable", "Evaluate reversible causes"],
+      "immediateActions": ["Start compressions immediately", "Attach AED/monitor", "Minimize pauses in CPR"],
+      "treatmentSteps": ["Shock shockable rhythms per monitor guidance", "Resume CPR immediately after shocks", "Manage airway and ventilate appropriately", "Continue rhythm checks at regular intervals"],
+      "contraindications": ["Do not interrupt CPR for prolonged airway attempts", "Avoid hyperventilation"],
+      "adultNotes": ["Ensure full chest recoil and rate/depth per current guidance"],
+      "pediatricNotes": ["Use pediatric pads/energy settings when appropriate"],
+      "medications": [
+        {"name": "Epinephrine", "dose": "Per current protocol interval", "route": "IV/IO", "notes": "Use in non-shockable and ongoing arrest per protocol."}
+      ],
+      "transportNotes": ["Consider termination criteria per local policy", "Coordinate destination based on ROSC status"],
+      "source": "Georgia State OEMS protocol summary",
+      "reviewDate": "2026-03-15",
+      "lastUpdated": "2026-03-15"
+    },
+    {
+      "id": "chest_pain_mi",
+      "title": "Chest Pain / Suspected ACS",
+      "aliases": ["mi", "heart attack", "acs", "cp"],
+      "category": "Cardiology",
+      "priorityRank": 2,
+      "overview": "Rapid identification of ischemic chest pain with ECG acquisition, aspirin when appropriate, supportive care, and timely destination planning.",
+      "signsSymptoms": ["Chest pressure or pain", "Dyspnea", "Diaphoresis", "Radiation to arm/jaw/back", "Nausea"],
+      "assessment": ["Focused cardiac history", "12-lead ECG as early as possible", "Vital signs and pain characteristics"],
+      "immediateActions": ["Place on monitor", "Obtain 12-lead ECG", "Establish IV access if indicated"],
+      "treatmentSteps": ["Administer aspirin if no contraindication", "Consider nitroglycerin if blood pressure allows and no contraindication", "Oxygen only when clinically indicated", "Reassess pain and perfusion frequently"],
+      "contraindications": ["Nitroglycerin contraindicated with hypotension or PDE-5 use", "Avoid aspirin with severe allergy or active major bleeding"],
+      "adultNotes": ["Serial ECGs improve STEMI detection"],
+      "pediatricNotes": ["True ACS is rare; broaden differential"],
+      "medications": [
+        {"name": "Aspirin", "dose": "Chewable per protocol", "route": "PO", "notes": "Give early when eligible."},
+        {"name": "Nitroglycerin", "dose": "Per protocol", "route": "SL", "notes": "Monitor blood pressure before each dose."}
+      ],
+      "transportNotes": ["Prefer PCI-capable destination when STEMI suspected", "Pre-alert receiving facility"],
+      "source": "Georgia State OEMS protocol summary",
+      "reviewDate": "2026-03-15",
+      "lastUpdated": "2026-03-15"
+    },
+    {
+      "id": "stroke",
+      "title": "Stroke / Suspected CVA",
+      "aliases": ["cva", "tia", "neuro deficit", "be fast"],
+      "category": "Neurology",
+      "priorityRank": 3,
+      "overview": "Identify stroke quickly, establish last known well time, protect airway and perfusion, and transport rapidly to an appropriate stroke center.",
+      "signsSymptoms": ["Facial droop", "Arm drift", "Speech changes", "Unilateral weakness", "Vision or balance changes"],
+      "assessment": ["Stroke scale per agency standard", "Determine exact last known well", "Check blood glucose early"],
+      "immediateActions": ["Perform focused neuro exam", "Elevate head if tolerated", "Notify receiving facility with stroke alert"],
+      "treatmentSteps": ["Manage airway and oxygenation", "Treat severe glucose abnormalities per protocol", "Avoid excessive BP reduction unless directed", "Rapid transport with minimal scene delay"],
+      "contraindications": ["Do not delay transport for nonessential interventions"],
+      "adultNotes": ["Large vessel occlusion signs may influence destination"],
+      "pediatricNotes": ["Pediatric stroke can mimic seizure or migraine"],
+      "medications": [
+        {"name": "Dextrose", "dose": "Per hypoglycemia protocol", "route": "IV/IO", "notes": "Only for documented hypoglycemia."}
+      ],
+      "transportNotes": ["Stroke center routing with last-known-well report"],
+      "source": "Georgia State OEMS protocol summary",
+      "reviewDate": "2026-03-15",
+      "lastUpdated": "2026-03-15"
+    },
+    {
+      "id": "respiratory_distress",
+      "title": "Respiratory Distress",
+      "aliases": ["sob", "dyspnea", "resp failure"],
+      "category": "Respiratory",
+      "priorityRank": 4,
+      "overview": "Stabilize oxygenation and ventilation, identify likely cause, and escalate support early for worsening fatigue or hypoxia.",
+      "signsSymptoms": ["Tachypnea", "Increased work of breathing", "Accessory muscle use", "Hypoxia", "Unable to speak full sentences"],
+      "assessment": ["Airway patency", "Breath sounds and effort", "Pulse oximetry and ETCO2 when available"],
+      "immediateActions": ["Position patient upright when tolerated", "Administer oxygen as indicated", "Prepare BVM/advanced airway backup"],
+      "treatmentSteps": ["Nebulized bronchodilator when appropriate", "Consider CPAP for selected patients", "Assist ventilations if tiring or inadequate", "Frequent reassessment"],
+      "contraindications": ["CPAP contraindicated with altered mental status or inability to protect airway"],
+      "adultNotes": ["Early CPAP may reduce intubation need in appropriate patients"],
+      "pediatricNotes": ["Watch for rapid fatigue and silent chest"],
+      "medications": [
+        {"name": "Albuterol", "dose": "Per protocol", "route": "Nebulized", "notes": "Use with wheeze/bronchospasm."}
+      ],
+      "transportNotes": ["Escalate destination if respiratory failure likely"],
+      "source": "Georgia State OEMS protocol summary",
+      "reviewDate": "2026-03-15",
+      "lastUpdated": "2026-03-15"
+    },
+    {
+      "id": "anaphylaxis",
+      "title": "Anaphylaxis",
+      "aliases": ["allergic reaction", "epi", "airway swelling"],
+      "category": "Allergy",
+      "priorityRank": 5,
+      "overview": "Treat life-threatening allergic reaction rapidly with epinephrine and airway-focused supportive care.",
+      "signsSymptoms": ["Airway edema", "Wheezing", "Hypotension", "Hives with systemic symptoms", "GI symptoms after allergen exposure"],
+      "assessment": ["Exposure history", "Airway and breathing status", "Perfusion and mental status"],
+      "immediateActions": ["Administer IM epinephrine promptly", "Provide oxygen", "Prepare for airway deterioration"],
+      "treatmentSteps": ["Repeat epinephrine per protocol if symptoms persist", "Consider bronchodilator for bronchospasm", "IV fluids for hypotension", "Rapid transport"],
+      "contraindications": ["No absolute contraindication to epinephrine in true anaphylaxis"],
+      "adultNotes": ["Treat early; delayed epinephrine worsens outcomes"],
+      "pediatricNotes": ["Weight-appropriate dosing critical"],
+      "medications": [
+        {"name": "Epinephrine", "dose": "IM per protocol", "route": "IM", "notes": "Primary life-saving treatment."}
+      ],
+      "transportNotes": ["Observe for biphasic symptoms as directed by receiving facility"],
+      "source": "Georgia State OEMS protocol summary",
+      "reviewDate": "2026-03-15",
+      "lastUpdated": "2026-03-15"
+    },
+    {
+      "id": "seizure",
+      "title": "Seizure",
+      "aliases": ["convulsion", "status epilepticus"],
+      "category": "Neurology",
+      "priorityRank": 6,
+      "overview": "Protect airway and patient safety, stop prolonged seizures with protocol-directed medication, and search for reversible causes.",
+      "signsSymptoms": ["Generalized tonic-clonic activity", "Postictal confusion", "Focal neurological findings"],
+      "assessment": ["Time seizure duration", "Check blood glucose", "Assess for trauma/infection/toxins"],
+      "immediateActions": ["Protect from injury", "Position to maintain airway", "Administer oxygen as needed"],
+      "treatmentSteps": ["If prolonged seizure, administer benzodiazepine per protocol", "Recheck glucose and treat if low", "Support ventilation if needed"],
+      "contraindications": ["Avoid restraining limbs forcefully", "Do not place objects in mouth"],
+      "adultNotes": ["Persistent seizure activity requires prompt pharmacologic management"],
+      "pediatricNotes": ["Consider febrile seizure context and cooling support"],
+      "medications": [
+        {"name": "Midazolam", "dose": "Per protocol", "route": "IN/IM/IV", "notes": "For ongoing seizure activity."}
+      ],
+      "transportNotes": ["Status epilepticus or recurrent seizures need high-priority transport"],
+      "source": "Georgia State OEMS protocol summary",
+      "reviewDate": "2026-03-15",
+      "lastUpdated": "2026-03-15"
+    },
+    {
+      "id": "diabetic_emergency",
+      "title": "Diabetic Emergency",
+      "aliases": ["hypoglycemia", "hyperglycemia", "dka"],
+      "category": "Endocrine",
+      "priorityRank": 7,
+      "overview": "Assess glucose early and treat symptomatic hypoglycemia rapidly while evaluating for contributing illness.",
+      "signsSymptoms": ["Altered mental status", "Diaphoresis", "Weakness", "Polyuria/polydipsia", "Kussmaul respirations"],
+      "assessment": ["Point-of-care glucose", "Mental status and airway", "Hydration and perfusion"],
+      "immediateActions": ["Check glucose immediately", "Protect airway", "Establish IV if indicated"],
+      "treatmentSteps": ["Treat low glucose with oral glucose or IV/IO dextrose per protocol", "Consider glucagon when IV unavailable", "Supportive care for hyperglycemia and dehydration"],
+      "contraindications": ["Avoid oral glucose in patients unable to protect airway"],
+      "adultNotes": ["Reassess glucose after treatment"],
+      "pediatricNotes": ["Use pediatric concentrations/doses per protocol"],
+      "medications": [
+        {"name": "Dextrose", "dose": "Per protocol", "route": "IV/IO", "notes": "For symptomatic hypoglycemia."},
+        {"name": "Glucagon", "dose": "Per protocol", "route": "IM/IN", "notes": "Alternative when IV access delayed."}
+      ],
+      "transportNotes": ["Persistent altered mental status requires transport even after glucose correction"],
+      "source": "Georgia State OEMS protocol summary",
+      "reviewDate": "2026-03-15",
+      "lastUpdated": "2026-03-15"
+    },
+    {
+      "id": "overdose",
+      "title": "Overdose / Poisoning",
+      "aliases": ["od", "toxic ingestion", "opioid"],
+      "category": "Toxicology",
+      "priorityRank": 8,
+      "overview": "Prioritize airway, breathing, and circulation with toxidrome-based treatment and scene safety awareness.",
+      "signsSymptoms": ["Altered mental status", "Respiratory depression", "Pinpoint pupils", "Abnormal vitals", "Possible ingestion evidence"],
+      "assessment": ["Scene safety and substance clues", "Airway and ventilation status", "Glucose and ECG as indicated"],
+      "immediateActions": ["Support ventilations first", "Administer naloxone for suspected opioid toxicity", "Monitor continuously"],
+      "treatmentSteps": ["Titrate naloxone to adequate respirations", "Treat hypoglycemia if present", "Consider poison center/medical control consultation", "Transport for observation"],
+      "contraindications": ["Avoid delaying ventilation while preparing medications"],
+      "adultNotes": ["Polysubstance exposure is common"],
+      "pediatricNotes": ["Accidental ingestion needs thorough history"],
+      "medications": [
+        {"name": "Naloxone", "dose": "Per protocol", "route": "IN/IM/IV", "notes": "Goal is respiratory improvement, not full arousal."}
+      ],
+      "transportNotes": ["Recurrent sedation can occur after naloxone"],
+      "source": "Georgia State OEMS protocol summary",
+      "reviewDate": "2026-03-15",
+      "lastUpdated": "2026-03-15"
+    },
+    {
+      "id": "trauma_bleeding",
+      "title": "Trauma / Hemorrhage Control",
+      "aliases": ["bleeding", "tourniquet", "major trauma"],
+      "category": "Trauma",
+      "priorityRank": 9,
+      "overview": "Control life-threatening hemorrhage quickly, manage airway/breathing threats, and expedite trauma-center transport.",
+      "signsSymptoms": ["External bleeding", "Signs of shock", "Mechanism concerning for severe injury"],
+      "assessment": ["Primary survey with hemorrhage emphasis", "Identify bleeding source", "Monitor perfusion"],
+      "immediateActions": ["Direct pressure", "Tourniquet for extremity hemorrhage when needed", "Hemostatic dressing for junctional bleeding"],
+      "treatmentSteps": ["Control airway and support breathing", "Spinal motion restriction as indicated", "Prevent hypothermia", "Rapid transport with trauma alert"],
+      "contraindications": ["Do not delay transport for extensive on-scene interventions"],
+      "adultNotes": ["Reassess distal perfusion when feasible"],
+      "pediatricNotes": ["Children can compensate then decline abruptly"],
+      "medications": [
+        {"name": "Analgesia", "dose": "Per protocol", "route": "IV/IN", "notes": "Consider after immediate life threats addressed."}
+      ],
+      "transportNotes": ["Trauma center destination preferred for major trauma"],
+      "source": "Georgia State OEMS protocol summary",
+      "reviewDate": "2026-03-15",
+      "lastUpdated": "2026-03-15"
+    },
+    {
+      "id": "burns",
+      "title": "Burns",
+      "aliases": ["thermal injury", "chemical burn", "electrical burn"],
+      "category": "Trauma",
+      "priorityRank": 10,
+      "overview": "Stop burning process, assess airway risk and burn severity, support perfusion and pain management.",
+      "signsSymptoms": ["Partial or full thickness burns", "Soot around airway", "Pain and blistering"],
+      "assessment": ["Estimate TBSA", "Assess airway/face burn involvement", "Check for associated trauma"],
+      "immediateActions": ["Remove from source", "Cool burn briefly if appropriate", "Cover with clean dry dressing"],
+      "treatmentSteps": ["Provide oxygen and airway monitoring", "Treat pain per protocol", "Consider fluid strategy for larger burns", "Avoid hypothermia"],
+      "contraindications": ["Do not apply ice directly", "Avoid prolonged cooling that causes hypothermia"],
+      "adultNotes": ["Burn center criteria guide destination"],
+      "pediatricNotes": ["Lower threshold for specialty consultation"],
+      "medications": [
+        {"name": "Analgesia", "dose": "Per protocol", "route": "IV/IN", "notes": "Titrate to pain and hemodynamics."}
+      ],
+      "transportNotes": ["Consider burn center if criteria met"],
+      "source": "Georgia State OEMS protocol summary",
+      "reviewDate": "2026-03-15",
+      "lastUpdated": "2026-03-15"
+    },
+    {
+      "id": "heat_illness",
+      "title": "Heat Illness",
+      "aliases": ["heat exhaustion", "heat stroke"],
+      "category": "Environmental",
+      "priorityRank": 11,
+      "overview": "Identify heat emergency severity, initiate active cooling early, and monitor for neurologic decline.",
+      "signsSymptoms": ["Hyperthermia", "Altered mental status", "Hot skin", "Tachycardia", "Dehydration"],
+      "assessment": ["Core temperature when available", "Mental status", "Hydration and perfusion"],
+      "immediateActions": ["Move to cooler environment", "Start active cooling", "Support airway as needed"],
+      "treatmentSteps": ["Aggressive cooling for heat stroke", "IV fluids per protocol", "Frequent reassessment"],
+      "contraindications": ["Do not delay cooling while awaiting transport"],
+      "adultNotes": ["Exertional heat stroke may progress rapidly"],
+      "pediatricNotes": ["Infants and children overheat quickly in enclosed spaces"],
+      "medications": [],
+      "transportNotes": ["High-priority transport for altered mental status or severe hyperthermia"],
+      "source": "Georgia State OEMS protocol summary",
+      "reviewDate": "2026-03-15",
+      "lastUpdated": "2026-03-15"
+    },
+    {
+      "id": "shock",
+      "title": "Shock",
+      "aliases": ["hypoperfusion", "hypotension"],
+      "category": "Critical Care",
+      "priorityRank": 12,
+      "overview": "Recognize shock early, identify likely etiology, and restore perfusion with targeted interventions.",
+      "signsSymptoms": ["Hypotension", "Tachycardia", "Pale/cool skin", "Altered mental status", "Delayed capillary refill"],
+      "assessment": ["Trend vital signs", "Identify cause (hemorrhagic, septic, cardiogenic, anaphylactic)", "Check lactate/ETCO2 if available"],
+      "immediateActions": ["Airway/oxygen support", "IV/IO access", "Control external bleeding if present"],
+      "treatmentSteps": ["Fluid resuscitation when indicated", "Cause-specific management", "Rapid reassessment after interventions"],
+      "contraindications": ["Avoid excessive fluids in suspected cardiogenic shock unless directed"],
+      "adultNotes": ["Look for occult bleeding in trauma"],
+      "pediatricNotes": ["Hypotension is often late in pediatric shock"],
+      "medications": [
+        {"name": "IV Fluids", "dose": "Per protocol", "route": "IV/IO", "notes": "Use reassessment-guided boluses."}
+      ],
+      "transportNotes": ["Escalate destination based on suspected etiology and instability"],
+      "source": "Georgia State OEMS protocol summary",
+      "reviewDate": "2026-03-15",
+      "lastUpdated": "2026-03-15"
+    },
+    {
+      "id": "altered_mental_status",
+      "title": "Altered Mental Status",
+      "aliases": ["ams", "confusion", "unresponsive"],
+      "category": "Neurology",
+      "priorityRank": 13,
+      "overview": "Use broad differential approach while correcting immediate threats such as hypoxia, hypoglycemia, and toxidrome-related respiratory depression.",
+      "signsSymptoms": ["Confusion", "Disorientation", "Lethargy", "Agitation", "Unresponsiveness"],
+      "assessment": ["Airway/breathing/circulation", "Blood glucose", "Focused neurologic and tox assessment"],
+      "immediateActions": ["Protect airway", "Check glucose", "Continuous monitoring"],
+      "treatmentSteps": ["Treat reversible causes per protocol", "Consider naloxone when opioid toxicity suspected", "Supportive transport with serial reassessment"],
+      "contraindications": ["Do not anchor on intoxication without ruling out life threats"],
+      "adultNotes": ["Medication effects and infection are common contributors"],
+      "pediatricNotes": ["Consider ingestion, trauma, and metabolic causes"],
+      "medications": [],
+      "transportNotes": ["Transport for persistent or unexplained AMS"],
+      "source": "Georgia State OEMS protocol summary",
+      "reviewDate": "2026-03-15",
+      "lastUpdated": "2026-03-15"
+    },
+    {
+      "id": "asthma_copd",
+      "title": "Asthma / COPD Exacerbation",
+      "aliases": ["bronchospasm", "wheezing", "copd"],
+      "category": "Respiratory",
+      "priorityRank": 14,
+      "overview": "Treat bronchospasm and ventilation fatigue early with bronchodilators and escalation to noninvasive ventilation when indicated.",
+      "signsSymptoms": ["Wheezing", "Prolonged expiratory phase", "Dyspnea", "Accessory muscle use"],
+      "assessment": ["Severity by speech/work of breathing", "Pulse oximetry", "History of prior severe episodes"],
+      "immediateActions": ["Oxygen as needed", "Nebulized bronchodilator", "Prepare escalation if tiring"],
+      "treatmentSteps": ["Repeat bronchodilator per protocol", "Consider adjunct medications per protocol", "CPAP for selected COPD patients", "Assist ventilations if failing"],
+      "contraindications": ["Do not delay assisted ventilation in impending respiratory failure"],
+      "adultNotes": ["Monitor for silent chest and fatigue"],
+      "pediatricNotes": ["Early aggressive bronchodilator therapy may prevent decline"],
+      "medications": [
+        {"name": "Albuterol/Ipratropium", "dose": "Per protocol", "route": "Nebulized", "notes": "Bronchodilator first-line."}
+      ],
+      "transportNotes": ["Frequent reassessment en route"],
+      "source": "Georgia State OEMS protocol summary",
+      "reviewDate": "2026-03-15",
+      "lastUpdated": "2026-03-15"
+    },
+    {
+      "id": "airway_obstruction",
+      "title": "Airway Obstruction",
+      "aliases": ["choking", "fbao", "airway block"],
+      "category": "Airway",
+      "priorityRank": 15,
+      "overview": "Rapidly relieve foreign body airway obstruction and support oxygenation/ventilation when complete obstruction is present.",
+      "signsSymptoms": ["Inability to speak or cough effectively", "Stridor", "Cyanosis", "Universal choking sign"],
+      "assessment": ["Differentiate partial versus complete obstruction", "Assess consciousness and oxygenation"],
+      "immediateActions": ["Encourage effective cough for partial obstruction", "Abdominal thrusts/chest thrusts per protocol for complete obstruction", "Prepare BLS/ALS airway maneuvers"],
+      "treatmentSteps": ["If patient becomes unresponsive, start CPR sequence and inspect airway per cycle", "Ventilate when possible", "Transport after relief for reassessment"],
+      "contraindications": ["Avoid blind finger sweeps"],
+      "adultNotes": ["High suspicion for aspirated food bolus"],
+      "pediatricNotes": ["Age-appropriate relief maneuvers required"],
+      "medications": [],
+      "transportNotes": ["Persistent respiratory symptoms after relief require evaluation"],
+      "source": "Georgia State OEMS protocol summary",
+      "reviewDate": "2026-03-15",
+      "lastUpdated": "2026-03-15"
+    },
+    {
+      "id": "childbirth",
+      "title": "Childbirth / OB Delivery",
+      "aliases": ["labor", "delivery", "ob", "pregnancy emergency"],
+      "category": "Obstetrics",
+      "priorityRank": 16,
+      "overview": "Support uncomplicated delivery when imminent, manage maternal and neonatal stabilization, and identify high-risk complications requiring rapid transport.",
+      "signsSymptoms": ["Regular contractions", "Crowning", "Vaginal bleeding", "Ruptured membranes"],
+      "assessment": ["Gestational age/history", "Contraction timing", "Evaluate for imminent delivery and complications"],
+      "immediateActions": ["Prepare delivery kit", "Position and support mother", "Call for additional resources early"],
+      "treatmentSteps": ["Support controlled delivery of head and shoulders", "Suction only when indicated", "Dry, warm, stimulate newborn", "Clamp/cut cord per protocol", "Manage postpartum hemorrhage risk"],
+      "contraindications": ["Do not delay delivery if crowning is present"],
+      "adultNotes": ["Watch for postpartum hemorrhage and eclampsia signs"],
+      "pediatricNotes": ["Neonatal airway, warmth, and ventilation are priorities"],
+      "medications": [],
+      "transportNotes": ["Transport mother and newborn together when stable"],
+      "source": "Georgia State OEMS protocol summary",
+      "reviewDate": "2026-03-15",
+      "lastUpdated": "2026-03-15"
+    }
+  ],
+  "flashcards": [
+    {"id":"fc_cardiac_arrest_1","protocolID":"cardiac_arrest","question":"First field priority in confirmed cardiac arrest?","answer":"Start high-quality CPR immediately and minimize interruptions.","tags":["CPR","rhythm"]},
+    {"id":"fc_cardiac_arrest_2","protocolID":"cardiac_arrest","question":"What should happen immediately after a shock?","answer":"Resume chest compressions without delay.","tags":["defibrillation","CPR"]},
+
+    {"id":"fc_chest_pain_mi_1","protocolID":"chest_pain_mi","question":"What diagnostic step should happen early in suspected ACS?","answer":"Obtain and interpret a 12-lead ECG as early as possible.","tags":["ECG","ACS"]},
+    {"id":"fc_chest_pain_mi_2","protocolID":"chest_pain_mi","question":"When is nitroglycerin generally avoided in ACS care?","answer":"With hypotension, suspected right-sided infarct concern, or PDE-5 inhibitor use per protocol.","tags":["nitroglycerin","contraindication"]},
+
+    {"id":"fc_stroke_1","protocolID":"stroke","question":"What time element is critical in stroke assessment?","answer":"Document exact last known well time.","tags":["stroke","time"]},
+    {"id":"fc_stroke_2","protocolID":"stroke","question":"Why check glucose in suspected stroke?","answer":"Hypoglycemia can mimic stroke and is immediately treatable.","tags":["glucose","stroke"]},
+
+    {"id":"fc_respiratory_distress_1","protocolID":"respiratory_distress","question":"What trend signals respiratory fatigue?","answer":"Rising work of breathing with declining mental status or decreasing air movement.","tags":["airway","respiratory"]},
+    {"id":"fc_respiratory_distress_2","protocolID":"respiratory_distress","question":"When is CPAP considered?","answer":"In appropriate awake patients with respiratory distress who can protect their airway.","tags":["CPAP","respiratory"]},
+
+    {"id":"fc_anaphylaxis_1","protocolID":"anaphylaxis","question":"Primary medication for anaphylaxis?","answer":"IM epinephrine as soon as anaphylaxis is recognized.","tags":["epinephrine","anaphylaxis"]},
+    {"id":"fc_anaphylaxis_2","protocolID":"anaphylaxis","question":"Is epinephrine delayed while obtaining IV access?","answer":"No. Epinephrine should not be delayed in true anaphylaxis.","tags":["epinephrine","priority"]},
+
+    {"id":"fc_seizure_1","protocolID":"seizure","question":"What reversible cause should be checked early in seizure calls?","answer":"Blood glucose abnormalities.","tags":["glucose","seizure"]},
+    {"id":"fc_seizure_2","protocolID":"seizure","question":"What is a key safety action during active seizure?","answer":"Protect the patient from injury and maintain airway positioning.","tags":["safety","airway"]},
+
+    {"id":"fc_diabetic_emergency_1","protocolID":"diabetic_emergency","question":"What confirms treatment path in diabetic emergency?","answer":"Point-of-care blood glucose value plus clinical status.","tags":["glucose","assessment"]},
+    {"id":"fc_diabetic_emergency_2","protocolID":"diabetic_emergency","question":"When is oral glucose contraindicated?","answer":"When the patient cannot protect their airway.","tags":["contraindication","airway"]},
+
+    {"id":"fc_overdose_1","protocolID":"overdose","question":"Immediate priority in opioid overdose?","answer":"Support ventilation and oxygenation first.","tags":["opioid","airway"]},
+    {"id":"fc_overdose_2","protocolID":"overdose","question":"Target response to naloxone in field care?","answer":"Adequate spontaneous respirations, not necessarily full alertness.","tags":["naloxone","opioid"]},
+
+    {"id":"fc_trauma_bleeding_1","protocolID":"trauma_bleeding","question":"First intervention for life-threatening external bleeding?","answer":"Direct pressure, then tourniquet/hemostatic measures as indicated.","tags":["hemorrhage","trauma"]},
+    {"id":"fc_trauma_bleeding_2","protocolID":"trauma_bleeding","question":"Why aggressively prevent hypothermia in trauma?","answer":"Hypothermia worsens coagulopathy and outcomes.","tags":["trauma","shock"]},
+
+    {"id":"fc_burns_1","protocolID":"burns","question":"Early airway concern in burn patients?","answer":"Inhalation injury signs like facial burns, soot, or hoarseness.","tags":["burns","airway"]},
+    {"id":"fc_burns_2","protocolID":"burns","question":"Why avoid applying ice directly to burns?","answer":"It can worsen tissue injury and cause hypothermia.","tags":["burns","contraindication"]},
+
+    {"id":"fc_heat_illness_1","protocolID":"heat_illness","question":"What action should not be delayed in heat stroke?","answer":"Active cooling.","tags":["heat","priority"]},
+    {"id":"fc_heat_illness_2","protocolID":"heat_illness","question":"Which neurologic sign suggests severe heat illness?","answer":"Altered mental status.","tags":["heat","neurology"]},
+
+    {"id":"fc_shock_1","protocolID":"shock","question":"Core principle in shock management?","answer":"Identify etiology while restoring perfusion and oxygen delivery.","tags":["shock","perfusion"]},
+    {"id":"fc_shock_2","protocolID":"shock","question":"Why reassess after each intervention in shock?","answer":"Response guides next fluid/airway/etiology-specific steps.","tags":["shock","reassessment"]},
+
+    {"id":"fc_altered_mental_status_1","protocolID":"altered_mental_status","question":"What test is mandatory early in AMS?","answer":"Blood glucose check.","tags":["AMS","glucose"]},
+    {"id":"fc_altered_mental_status_2","protocolID":"altered_mental_status","question":"Why avoid assuming intoxication as sole diagnosis?","answer":"Life-threatening causes can mimic intoxication and must be excluded.","tags":["AMS","differential"]},
+
+    {"id":"fc_asthma_copd_1","protocolID":"asthma_copd","question":"First-line medication category for asthma/COPD flare?","answer":"Bronchodilator therapy per protocol.","tags":["bronchodilator","respiratory"]},
+    {"id":"fc_asthma_copd_2","protocolID":"asthma_copd","question":"What finding may indicate impending failure in severe asthma/COPD?","answer":"Fatigue with decreasing air movement or silent chest.","tags":["respiratory failure","assessment"]},
+
+    {"id":"fc_airway_obstruction_1","protocolID":"airway_obstruction","question":"Key distinction in choking assessment?","answer":"Partial versus complete airway obstruction.","tags":["choking","airway"]},
+    {"id":"fc_airway_obstruction_2","protocolID":"airway_obstruction","question":"Should blind finger sweeps be performed?","answer":"No, blind sweeps are contraindicated.","tags":["airway","contraindication"]},
+
+    {"id":"fc_childbirth_1","protocolID":"childbirth","question":"If crowning is present, what is the plan?","answer":"Prepare for immediate controlled delivery on scene.","tags":["OB","delivery"]},
+    {"id":"fc_childbirth_2","protocolID":"childbirth","question":"Initial neonatal priorities after delivery?","answer":"Warmth, airway support as needed, and effective ventilation assessment.","tags":["neonatal","OB"]}
+  ],
+  "quizQuestions": [
+    {"id":"qq_cardiac_arrest_1","protocolID":"cardiac_arrest","prompt":"You confirm pulseless cardiac arrest. Which action is highest priority?","options":["Start CPR and attach monitor/AED","Secure IV before compressions","Transport immediately without rhythm analysis","Wait for ALS before intervention"],"correctIndex":0,"rationale":"Early CPR and defibrillation readiness are time-critical interventions.","tags":["CPR","priority"]},
+    {"id":"qq_cardiac_arrest_2","protocolID":"cardiac_arrest","prompt":"After delivering a shock, the next step is:","options":["Recheck pulse for 30 seconds","Resume chest compressions immediately","Pause for airway placement","Administer glucose"],"correctIndex":1,"rationale":"Minimizing post-shock pause improves perfusion and outcomes.","tags":["defibrillation","CPR"]},
+
+    {"id":"qq_chest_pain_mi_1","protocolID":"chest_pain_mi","prompt":"Best early diagnostic action in suspected ACS?","options":["12-lead ECG","Serial chest X-rays","Orthostatic vitals","Urinalysis"],"correctIndex":0,"rationale":"Early ECG supports time-sensitive cardiac destination and treatment decisions.","tags":["ECG","ACS"]},
+    {"id":"qq_chest_pain_mi_2","protocolID":"chest_pain_mi","prompt":"Nitroglycerin should be withheld when:","options":["Pain is severe","Blood pressure is low","Patient is anxious","ECG is normal"],"correctIndex":1,"rationale":"Hypotension is a major contraindication in field protocols.","tags":["nitroglycerin","contraindication"]},
+
+    {"id":"qq_stroke_1","protocolID":"stroke","prompt":"Most time-sensitive data point in stroke alert handoff?","options":["Last known well","Meal history","Medication refill date","Urine output"],"correctIndex":0,"rationale":"Eligibility for stroke therapies depends on precise onset/last-known-well timing.","tags":["stroke","time"]},
+    {"id":"qq_stroke_2","protocolID":"stroke","prompt":"Why check glucose in stroke-like symptoms?","options":["To guide anticoagulation","To rule out stroke mimic","To reduce blood pressure","To confirm hemorrhage"],"correctIndex":1,"rationale":"Hypoglycemia can present with focal neurologic deficits.","tags":["glucose","stroke mimic"]},
+
+    {"id":"qq_respiratory_distress_1","protocolID":"respiratory_distress","prompt":"A distress patient is tiring with poor tidal volume. Best next step?","options":["Wait for spontaneous recovery","Assist ventilations","Encourage walking","Delay treatment for full history"],"correctIndex":1,"rationale":"Ventilatory support should not be delayed when fatigue develops.","tags":["ventilation","airway"]},
+    {"id":"qq_respiratory_distress_2","protocolID":"respiratory_distress","prompt":"CPAP is most appropriate when the patient:","options":["Is vomiting actively","Cannot follow commands","Is alert and protecting airway","Has complete airway obstruction"],"correctIndex":2,"rationale":"Patient cooperation and airway protection are key CPAP prerequisites.","tags":["CPAP","selection"]},
+
+    {"id":"qq_anaphylaxis_1","protocolID":"anaphylaxis","prompt":"First-line medication in true anaphylaxis is:","options":["Diphenhydramine","Epinephrine IM","Methylprednisolone","Albuterol only"],"correctIndex":1,"rationale":"Epinephrine is the primary life-saving medication.","tags":["anaphylaxis","epinephrine"]},
+    {"id":"qq_anaphylaxis_2","protocolID":"anaphylaxis","prompt":"Best approach if severe anaphylaxis persists after first dose?","options":["Avoid repeat epinephrine","Repeat epinephrine per protocol and reassess","Stop treatment and transport only","Give oral fluids"],"correctIndex":1,"rationale":"Repeat dosing per protocol is often needed for persistent severe symptoms.","tags":["anaphylaxis","reassessment"]},
+
+    {"id":"qq_seizure_1","protocolID":"seizure","prompt":"Which immediate test helps identify reversible seizure cause?","options":["Blood glucose","Troponin","Urinalysis","Amylase"],"correctIndex":0,"rationale":"Glucose derangements are common and rapidly treatable.","tags":["seizure","glucose"]},
+    {"id":"qq_seizure_2","protocolID":"seizure","prompt":"During active seizure, you should:","options":["Place object in mouth","Restrain all movement","Protect patient and maintain airway","Delay intervention until seizure stops"],"correctIndex":2,"rationale":"Injury prevention and airway support are core priorities.","tags":["seizure","safety"]},
+
+    {"id":"qq_diabetic_emergency_1","protocolID":"diabetic_emergency","prompt":"Unresponsive diabetic patient with low glucose and no IV access. Best option?","options":["Oral glucose","Glucagon per protocol","No treatment","Insulin"],"correctIndex":1,"rationale":"Glucagon is appropriate when IV access is delayed and airway is not safe for oral glucose.","tags":["hypoglycemia","glucagon"]},
+    {"id":"qq_diabetic_emergency_2","protocolID":"diabetic_emergency","prompt":"After hypoglycemia treatment, priority is to:","options":["Immediately clear scene","Recheck glucose and mental status","Start antibiotics","Withhold monitoring"],"correctIndex":1,"rationale":"Reassessment confirms response and guides disposition.","tags":["reassessment","glucose"]},
+
+    {"id":"qq_overdose_1","protocolID":"overdose","prompt":"In suspected opioid overdose with slow respirations, first intervention is:","options":["Ventilation support","Immediate transport with no treatment","Physical stimulation only","Activated charcoal"],"correctIndex":0,"rationale":"Airway and breathing support precede all other care.","tags":["opioid","airway"]},
+    {"id":"qq_overdose_2","protocolID":"overdose","prompt":"Naloxone should be titrated to:","options":["Complete agitation","Normal respirations","Pupil dilation","Pain control"],"correctIndex":1,"rationale":"Goal is adequate ventilation, not full arousal.","tags":["naloxone","opioid"]},
+
+    {"id":"qq_trauma_bleeding_1","protocolID":"trauma_bleeding","prompt":"Life-threatening extremity hemorrhage not controlled by pressure requires:","options":["Delayed care","Tourniquet application","Only gauze wrap","Immediate splinting"],"correctIndex":1,"rationale":"Tourniquet use is appropriate for severe uncontrolled extremity bleeding.","tags":["hemorrhage","tourniquet"]},
+    {"id":"qq_trauma_bleeding_2","protocolID":"trauma_bleeding","prompt":"Why keep trauma patients warm?","options":["Comfort only","Prevents coagulopathy worsening","Reduces pain only","Improves oxygen tank life"],"correctIndex":1,"rationale":"Hypothermia contributes to poor coagulation and worse outcomes.","tags":["trauma","shock"]},
+
+    {"id":"qq_burns_1","protocolID":"burns","prompt":"Which finding raises concern for inhalation injury?","options":["Isolated hand blister","Soot around mouth/nose","Mild sunburn","Small splash burn on leg"],"correctIndex":1,"rationale":"Soot and facial burn findings increase airway risk.","tags":["burns","airway"]},
+    {"id":"qq_burns_2","protocolID":"burns","prompt":"Recommended field burn care includes:","options":["Apply ice directly","Cover with clean dry dressing","Break blisters","Apply butter/ointment"],"correctIndex":1,"rationale":"Clean dry coverage protects tissue and limits contamination.","tags":["burns","treatment"]},
+
+    {"id":"qq_heat_illness_1","protocolID":"heat_illness","prompt":"In heat stroke, best immediate intervention is:","options":["Delay cooling until hospital","Active cooling now","Give oral antipyretic only","Place in warm environment"],"correctIndex":1,"rationale":"Early active cooling is time-critical.","tags":["heat","priority"]},
+    {"id":"qq_heat_illness_2","protocolID":"heat_illness","prompt":"Altered mental status with high heat exposure suggests:","options":["Mild exhaustion only","Potential heat stroke","Simple anxiety","Isolated dehydration only"],"correctIndex":1,"rationale":"Neurologic dysfunction is a severe heat illness warning sign.","tags":["heat","neurology"]},
+
+    {"id":"qq_shock_1","protocolID":"shock","prompt":"Initial shock management includes:","options":["Ignore etiology","Support airway/perfusion and identify cause","Delay vitals","Avoid reassessment"],"correctIndex":1,"rationale":"Shock care requires simultaneous stabilization and cause identification.","tags":["shock","assessment"]},
+    {"id":"qq_shock_2","protocolID":"shock","prompt":"In possible cardiogenic shock, fluid strategy should be:","options":["Large unmonitored boluses only","Careful protocol-guided reassessment","Never give fluid","No oxygen support"],"correctIndex":1,"rationale":"Cardiogenic states need cautious, reassessment-based fluid decisions.","tags":["shock","fluid"]},
+
+    {"id":"qq_altered_mental_status_1","protocolID":"altered_mental_status","prompt":"Mandatory early check in altered mental status call:","options":["Blood glucose","Dental exam","Audiogram","Skin biopsy"],"correctIndex":0,"rationale":"Hypoglycemia must be ruled out immediately.","tags":["AMS","glucose"]},
+    {"id":"qq_altered_mental_status_2","protocolID":"altered_mental_status","prompt":"Best mindset in AMS assessment?","options":["Assume intoxication","Use broad differential and treat reversibles","Wait for hospital diagnostics only","Avoid airway assessment"],"correctIndex":1,"rationale":"Systematic broad assessment prevents missed life threats.","tags":["AMS","differential"]},
+
+    {"id":"qq_asthma_copd_1","protocolID":"asthma_copd","prompt":"First-line treatment for bronchospasm is:","options":["Antibiotics","Bronchodilator therapy","Sedatives","Diuretics"],"correctIndex":1,"rationale":"Bronchodilators are core early therapy for acute bronchospasm.","tags":["respiratory","bronchodilator"]},
+    {"id":"qq_asthma_copd_2","protocolID":"asthma_copd","prompt":"A 'silent chest' in severe asthma may indicate:","options":["Improvement","Impending respiratory failure","No need for treatment","Only anxiety"],"correctIndex":1,"rationale":"Poor air movement in severe distress is a high-risk finding.","tags":["respiratory failure","assessment"]},
+
+    {"id":"qq_airway_obstruction_1","protocolID":"airway_obstruction","prompt":"Complete airway obstruction in conscious adult is managed first with:","options":["Blind finger sweep","Abdominal thrusts per protocol","Oral glucose","Supine positioning only"],"correctIndex":1,"rationale":"Appropriate age-based foreign body maneuvers are first-line.","tags":["airway","choking"]},
+    {"id":"qq_airway_obstruction_2","protocolID":"airway_obstruction","prompt":"Blind finger sweeps are:","options":["Recommended","Contraindicated","Only for children","Required before CPR"],"correctIndex":1,"rationale":"Blind sweeps can worsen obstruction and cause trauma.","tags":["airway","contraindication"]},
+
+    {"id":"qq_childbirth_1","protocolID":"childbirth","prompt":"If crowning is visible, EMS should:","options":["Delay care for transport","Prepare for controlled field delivery","Administer nitroglycerin","Stop contractions"],"correctIndex":1,"rationale":"Imminent delivery should be managed safely where it occurs.","tags":["OB","delivery"]},
+    {"id":"qq_childbirth_2","protocolID":"childbirth","prompt":"Immediate newborn priorities are:","options":["Weight check and bath","Warmth and airway/ventilation support","Early feeding","Transport mother only"],"correctIndex":1,"rationale":"Thermal support and breathing assessment are immediate newborn priorities.","tags":["OB","neonatal"]}
+  ],
+  "scenarios": [
+    {
+      "id": "sc_cardiac_arrest",
+      "protocolID": "cardiac_arrest",
+      "title": "Unresponsive in Public Building",
+      "category": "Cardiology",
+      "dispatch": "58-year-old male collapsed, not breathing normally.",
+      "stages": [
+        {"id":"sc_cardiac_arrest_s1","question":"On arrival patient is pulseless. First move?","options":[{"id":"a","text":"Start CPR and apply monitor","outcome":"Correct. Early compressions and rhythm evaluation are critical.","tag":"CPR"},{"id":"b","text":"Search for medical history first","outcome":"Delayed intervention increases risk.","tag":"priority"}],"correctOptionID":"a"},
+        {"id":"sc_cardiac_arrest_s2","question":"Rhythm is shockable. Best action?","options":[{"id":"a","text":"Defibrillate, then resume compressions","outcome":"Correct sequence for shockable arrest.","tag":"defibrillation"},{"id":"b","text":"Check pulse for one minute first","outcome":"Prolonged pause is not recommended.","tag":"pause"}],"correctOptionID":"a"}
+      ],
+      "debrief": "High-quality CPR plus rapid defibrillation remains core for shockable arrest.",
+      "tags": ["CPR","defibrillation"]
+    },
+    {
+      "id": "sc_chest_pain_mi",
+      "protocolID": "chest_pain_mi",
+      "title": "Chest Pressure at Home",
+      "category": "Cardiology",
+      "dispatch": "64-year-old with crushing chest pain and diaphoresis.",
+      "stages": [
+        {"id":"sc_chest_pain_mi_s1","question":"Initial focused action?","options":[{"id":"a","text":"Obtain 12-lead ECG and monitor","outcome":"Correct. Early ECG informs destination and care.","tag":"ECG"},{"id":"b","text":"Delay ECG until hospital","outcome":"Missed opportunity for prehospital activation.","tag":"delay"}],"correctOptionID":"a"},
+        {"id":"sc_chest_pain_mi_s2","question":"BP is borderline low. Next medication choice?","options":[{"id":"a","text":"Give nitroglycerin anyway","outcome":"Risky with low BP.","tag":"contraindication"},{"id":"b","text":"Avoid nitroglycerin and reassess","outcome":"Correct. Follow contraindication guidance.","tag":"nitroglycerin"}],"correctOptionID":"b"}
+      ],
+      "debrief": "ECG timing and contraindication checks are frequent ACS pitfalls.",
+      "tags": ["ECG","nitroglycerin"]
+    },
+    {
+      "id": "sc_stroke",
+      "protocolID": "stroke",
+      "title": "Sudden Speech Deficit",
+      "category": "Neurology",
+      "dispatch": "71-year-old with slurred speech and unilateral weakness.",
+      "stages": [
+        {"id":"sc_stroke_s1","question":"Critical information to establish first?","options":[{"id":"a","text":"Last known well time","outcome":"Correct. Time-sensitive stroke care depends on this.","tag":"time"},{"id":"b","text":"Preferred pharmacy","outcome":"Not immediately relevant.","tag":"priority"}],"correctOptionID":"a"},
+        {"id":"sc_stroke_s2","question":"Blood glucose is 42 mg/dL. Best response?","options":[{"id":"a","text":"Treat hypoglycemia per protocol","outcome":"Correct. Hypoglycemia can mimic stroke.","tag":"glucose"},{"id":"b","text":"Ignore and transport only","outcome":"Missed reversible cause.","tag":"stroke mimic"}],"correctOptionID":"a"}
+      ],
+      "debrief": "Treat reversible mimics while preserving stroke-alert speed.",
+      "tags": ["stroke","glucose"]
+    },
+    {
+      "id": "sc_respiratory_distress",
+      "protocolID": "respiratory_distress",
+      "title": "Progressive Shortness of Breath",
+      "category": "Respiratory",
+      "dispatch": "Patient speaking in one-word phrases with accessory use.",
+      "stages": [
+        {"id":"sc_respiratory_distress_s1","question":"Initial action set?","options":[{"id":"a","text":"Position upright, oxygen as indicated, monitor","outcome":"Correct first bundle.","tag":"airway"},{"id":"b","text":"Lay flat and delay treatment","outcome":"Worsens distress.","tag":"priority"}],"correctOptionID":"a"},
+        {"id":"sc_respiratory_distress_s2","question":"Patient becomes fatigued with shallow respirations. Best next step?","options":[{"id":"a","text":"Assist ventilations","outcome":"Correct escalation.","tag":"ventilation"},{"id":"b","text":"Continue observation only","outcome":"Delays life-supporting ventilation.","tag":"delay"}],"correctOptionID":"a"}
+      ],
+      "debrief": "Escalate quickly when fatigue appears.",
+      "tags": ["ventilation","airway"]
+    },
+    {
+      "id": "sc_anaphylaxis",
+      "protocolID": "anaphylaxis",
+      "title": "Allergen Exposure with Wheeze",
+      "category": "Allergy",
+      "dispatch": "32-year-old with hives, wheeze, and throat tightness.",
+      "stages": [
+        {"id":"sc_anaphylaxis_s1","question":"Primary medication now?","options":[{"id":"a","text":"IM epinephrine","outcome":"Correct life-saving treatment.","tag":"epinephrine"},{"id":"b","text":"Antihistamine first only","outcome":"Insufficient for severe anaphylaxis.","tag":"priority"}],"correctOptionID":"a"},
+        {"id":"sc_anaphylaxis_s2","question":"Symptoms persist after first dose. Next?","options":[{"id":"a","text":"Repeat epinephrine per protocol and reassess","outcome":"Correct ongoing management.","tag":"reassessment"},{"id":"b","text":"No further medication","outcome":"Undertreats ongoing anaphylaxis.","tag":"delay"}],"correctOptionID":"a"}
+      ],
+      "debrief": "Do not delay epinephrine in severe reactions.",
+      "tags": ["epinephrine","anaphylaxis"]
+    },
+    {
+      "id": "sc_seizure",
+      "protocolID": "seizure",
+      "title": "Active Convulsions",
+      "category": "Neurology",
+      "dispatch": "19-year-old with seizure activity >5 minutes.",
+      "stages": [
+        {"id":"sc_seizure_s1","question":"Priority during active seizure?","options":[{"id":"a","text":"Protect from injury and manage airway","outcome":"Correct immediate safety approach.","tag":"safety"},{"id":"b","text":"Restrain forcefully","outcome":"Can cause injury.","tag":"contraindication"}],"correctOptionID":"a"},
+        {"id":"sc_seizure_s2","question":"Seizure continues despite initial support. Next?","options":[{"id":"a","text":"Give benzodiazepine per protocol","outcome":"Correct for prolonged seizure.","tag":"seizure"},{"id":"b","text":"Delay all meds until ED","outcome":"Delayed seizure control increases risk.","tag":"delay"}],"correctOptionID":"a"}
+      ],
+      "debrief": "Status seizure requires time-sensitive medication plus airway vigilance.",
+      "tags": ["seizure","airway"]
+    },
+    {
+      "id": "sc_diabetic_emergency",
+      "protocolID": "diabetic_emergency",
+      "title": "Confused Diabetic Patient",
+      "category": "Endocrine",
+      "dispatch": "Patient with altered behavior and history of insulin use.",
+      "stages": [
+        {"id":"sc_diabetic_emergency_s1","question":"Immediate diagnostic action?","options":[{"id":"a","text":"Check blood glucose","outcome":"Correct. This directs urgent treatment.","tag":"glucose"},{"id":"b","text":"Give insulin empirically","outcome":"Unsafe without glucose data.","tag":"contraindication"}],"correctOptionID":"a"},
+        {"id":"sc_diabetic_emergency_s2","question":"Patient cannot swallow safely and glucose is low. Next?","options":[{"id":"a","text":"Give oral glucose","outcome":"Airway risk.","tag":"airway"},{"id":"b","text":"Use IV dextrose or glucagon per protocol","outcome":"Correct route selection.","tag":"hypoglycemia"}],"correctOptionID":"b"}
+      ],
+      "debrief": "Route selection depends on airway protection and access.",
+      "tags": ["glucose","hypoglycemia"]
+    },
+    {
+      "id": "sc_overdose",
+      "protocolID": "overdose",
+      "title": "Possible Opioid Overdose",
+      "category": "Toxicology",
+      "dispatch": "Found minimally responsive with slow respirations.",
+      "stages": [
+        {"id":"sc_overdose_s1","question":"First treatment priority?","options":[{"id":"a","text":"Ventilation support","outcome":"Correct airway-first management.","tag":"airway"},{"id":"b","text":"Wait for tox screen","outcome":"Delays life support.","tag":"delay"}],"correctOptionID":"a"},
+        {"id":"sc_overdose_s2","question":"After naloxone, patient breathing improves but remains drowsy. Next?","options":[{"id":"a","text":"Observe and continue monitoring","outcome":"Correct target response achieved.","tag":"naloxone"},{"id":"b","text":"Give repeated doses until fully alert","outcome":"Over-correction may be unnecessary.","tag":"opioid"}],"correctOptionID":"a"}
+      ],
+      "debrief": "Naloxone goals focus on ventilation, not full wakefulness.",
+      "tags": ["opioid","naloxone"]
+    },
+    {
+      "id": "sc_trauma_bleeding",
+      "protocolID": "trauma_bleeding",
+      "title": "Motor Vehicle Trauma with Bleeding",
+      "category": "Trauma",
+      "dispatch": "High-speed MVC, severe leg bleeding.",
+      "stages": [
+        {"id":"sc_trauma_bleeding_s1","question":"Best first hemorrhage step?","options":[{"id":"a","text":"Direct pressure, then tourniquet if needed","outcome":"Correct hemorrhage sequence.","tag":"hemorrhage"},{"id":"b","text":"Pain meds before bleeding control","outcome":"Life threat not addressed first.","tag":"priority"}],"correctOptionID":"a"},
+        {"id":"sc_trauma_bleeding_s2","question":"During transport patient is cold and clammy. Additional action?","options":[{"id":"a","text":"Actively prevent hypothermia","outcome":"Correct trauma support.","tag":"shock"},{"id":"b","text":"Remove blankets for exam only","outcome":"Can worsen hypothermia.","tag":"contraindication"}],"correctOptionID":"a"}
+      ],
+      "debrief": "Bleeding control and hypothermia prevention are tightly linked in trauma outcomes.",
+      "tags": ["hemorrhage","shock"]
+    },
+    {
+      "id": "sc_burns",
+      "protocolID": "burns",
+      "title": "Kitchen Fire Burn Injury",
+      "category": "Trauma",
+      "dispatch": "Adult with arm burns and singed facial hair.",
+      "stages": [
+        {"id":"sc_burns_s1","question":"Immediate post-extrication burn care?","options":[{"id":"a","text":"Cover with clean dry dressing","outcome":"Correct initial burn protection.","tag":"burns"},{"id":"b","text":"Apply ice directly","outcome":"Not recommended.","tag":"contraindication"}],"correctOptionID":"a"},
+        {"id":"sc_burns_s2","question":"Facial burns and soot suggest concern for:","options":[{"id":"a","text":"Inhalation injury and airway risk","outcome":"Correct concern.","tag":"airway"},{"id":"b","text":"No airway issue","outcome":"Potentially dangerous miss.","tag":"assessment"}],"correctOptionID":"a"}
+      ],
+      "debrief": "Airway surveillance is essential when inhalation injury signs appear.",
+      "tags": ["burns","airway"]
+    },
+    {
+      "id": "sc_heat_illness",
+      "protocolID": "heat_illness",
+      "title": "Collapsed Runner",
+      "category": "Environmental",
+      "dispatch": "Runner collapsed in high heat with confusion.",
+      "stages": [
+        {"id":"sc_heat_illness_s1","question":"Most important early intervention?","options":[{"id":"a","text":"Start active cooling immediately","outcome":"Correct heat stroke response.","tag":"heat"},{"id":"b","text":"Delay cooling until hospital","outcome":"Delay worsens outcomes.","tag":"priority"}],"correctOptionID":"a"},
+        {"id":"sc_heat_illness_s2","question":"Patient remains altered despite cooling started. Next?","options":[{"id":"a","text":"High-priority transport with ongoing cooling","outcome":"Correct escalation.","tag":"transport"},{"id":"b","text":"Terminate care on scene","outcome":"Unsafe disposition.","tag":"contraindication"}],"correctOptionID":"a"}
+      ],
+      "debrief": "Active cooling should begin in the field without delay.",
+      "tags": ["heat","transport"]
+    },
+    {
+      "id": "sc_shock",
+      "protocolID": "shock",
+      "title": "Undifferentiated Hypotension",
+      "category": "Critical Care",
+      "dispatch": "Patient pale, hypotensive, and confused.",
+      "stages": [
+        {"id":"sc_shock_s1","question":"Initial bundle?","options":[{"id":"a","text":"Airway support, monitoring, IV access","outcome":"Correct stabilization sequence.","tag":"shock"},{"id":"b","text":"No vitals needed","outcome":"Critical data missing.","tag":"assessment"}],"correctOptionID":"a"},
+        {"id":"sc_shock_s2","question":"After first fluid bolus, what is key?","options":[{"id":"a","text":"Immediate reassessment of perfusion","outcome":"Correct response-driven care.","tag":"reassessment"},{"id":"b","text":"Give repeated large boluses without checks","outcome":"Can worsen some shock types.","tag":"fluid"}],"correctOptionID":"a"}
+      ],
+      "debrief": "Shock management is dynamic and reassessment-driven.",
+      "tags": ["shock","reassessment"]
+    },
+    {
+      "id": "sc_altered_mental_status",
+      "protocolID": "altered_mental_status",
+      "title": "Unknown AMS at Bus Stop",
+      "category": "Neurology",
+      "dispatch": "Middle-aged adult, confused and intermittently responsive.",
+      "stages": [
+        {"id":"sc_altered_mental_status_s1","question":"First diagnostic intervention?","options":[{"id":"a","text":"Check blood glucose","outcome":"Correct reversible-cause check.","tag":"glucose"},{"id":"b","text":"Assume intoxication and monitor only","outcome":"Misses alternative critical causes.","tag":"differential"}],"correctOptionID":"a"},
+        {"id":"sc_altered_mental_status_s2","question":"Respirations become shallow with pinpoint pupils. Next?","options":[{"id":"a","text":"Support breathing and consider naloxone","outcome":"Correct toxidrome-based care.","tag":"opioid"},{"id":"b","text":"No airway intervention needed","outcome":"Unsafe in hypoventilation.","tag":"airway"}],"correctOptionID":"a"}
+      ],
+      "debrief": "Maintain broad differential while treating immediate threats.",
+      "tags": ["AMS","glucose"]
+    },
+    {
+      "id": "sc_asthma_copd",
+      "protocolID": "asthma_copd",
+      "title": "Severe Wheezing Episode",
+      "category": "Respiratory",
+      "dispatch": "Known COPD patient with severe dyspnea and wheeze.",
+      "stages": [
+        {"id":"sc_asthma_copd_s1","question":"First-line treatment?","options":[{"id":"a","text":"Bronchodilator therapy and oxygen as indicated","outcome":"Correct first response.","tag":"bronchodilator"},{"id":"b","text":"Sedative to reduce anxiety only","outcome":"Does not treat bronchospasm.","tag":"priority"}],"correctOptionID":"a"},
+        {"id":"sc_asthma_copd_s2","question":"Air movement declines and fatigue increases. Next step?","options":[{"id":"a","text":"Escalate ventilatory support","outcome":"Correct recognition of impending failure.","tag":"respiratory failure"},{"id":"b","text":"Stop treatment and observe","outcome":"Unsafe delay.","tag":"delay"}],"correctOptionID":"a"}
+      ],
+      "debrief": "Failure signs require rapid escalation beyond nebulizers alone.",
+      "tags": ["respiratory","respiratory failure"]
+    },
+    {
+      "id": "sc_airway_obstruction",
+      "protocolID": "airway_obstruction",
+      "title": "Restaurant Choking Call",
+      "category": "Airway",
+      "dispatch": "Adult unable to speak after choking on food.",
+      "stages": [
+        {"id":"sc_airway_obstruction_s1","question":"Conscious adult with complete obstruction. Correct action?","options":[{"id":"a","text":"Perform abdominal thrusts per protocol","outcome":"Correct maneuver for complete obstruction.","tag":"choking"},{"id":"b","text":"Blind finger sweep","outcome":"Contraindicated.","tag":"contraindication"}],"correctOptionID":"a"},
+        {"id":"sc_airway_obstruction_s2","question":"Patient becomes unresponsive. Next?","options":[{"id":"a","text":"Begin CPR sequence and airway checks per cycle","outcome":"Correct transition to unresponsive algorithm.","tag":"CPR"},{"id":"b","text":"Transport without intervention","outcome":"Life-saving care delayed.","tag":"priority"}],"correctOptionID":"a"}
+      ],
+      "debrief": "Partial vs complete obstruction recognition drives treatment choice.",
+      "tags": ["airway","choking"]
+    },
+    {
+      "id": "sc_childbirth",
+      "protocolID": "childbirth",
+      "title": "Imminent Delivery",
+      "category": "Obstetrics",
+      "dispatch": "Pregnant patient with contractions every 2 minutes and crowning.",
+      "stages": [
+        {"id":"sc_childbirth_s1","question":"With crowning present, best plan?","options":[{"id":"a","text":"Prepare controlled field delivery","outcome":"Correct for imminent birth.","tag":"delivery"},{"id":"b","text":"Attempt rapid transport before delivery","outcome":"Unsafe when delivery is imminent.","tag":"priority"}],"correctOptionID":"a"},
+        {"id":"sc_childbirth_s2","question":"After delivery, immediate newborn care includes:","options":[{"id":"a","text":"Warm, dry, stimulate, assess breathing","outcome":"Correct neonatal priorities.","tag":"neonatal"},{"id":"b","text":"Delay assessment until hospital","outcome":"Critical early care delayed.","tag":"assessment"}],"correctOptionID":"a"}
+      ],
+      "debrief": "Field OB success depends on calm setup and immediate neonatal support.",
+      "tags": ["OB","neonatal"]
+    }
+  ]
+}
